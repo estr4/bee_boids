@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3c38wf1yrhsk"]
+
+[ext_resource type="Script" uid="uid://d11n60ldnp4n2" path="res://bees/BeesState.cs" id="2_83rqg"]
+
+[node name="Main" type="Node2D"]
+
+[node name="BeesState" type="Node2D" parent="."]
+script = ExtResource("2_83rqg")
+FriendRadius = 50.0
+AvoidRadius = 30.0
+MinVelocity = 25.0
+MaxVelocity = 100.0
+AlignmentFactor = 5.0
+CohesionFactor = 5.0
+SeparationFactor = 5.0
+metadata/_custom_type_script = "uid://d11n60ldnp4n2"

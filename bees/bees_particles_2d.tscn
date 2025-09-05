@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3 uid="uid://cgysu65eguahm"]
+
+[ext_resource type="Texture2D" uid="uid://hgva1w6advud" path="res://assets/bee.png" id="1_avu24"]
+[ext_resource type="Shader" uid="uid://bq8yg3janbu8k" path="res://bees/bees_particles.gdshader" id="2_2b2tm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nh322"]
+shader = ExtResource("2_2b2tm")
+shader_parameter/scale = Vector2(1, 1)
+
+[node name="BeesParticles2D" type="GPUParticles2D"]
+texture = ExtResource("1_avu24")
+process_material = SubResource("ShaderMaterial_nh322")
