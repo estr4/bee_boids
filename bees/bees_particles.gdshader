@@ -1,7 +1,7 @@
 shader_type particles;
 
 uniform sampler2D bees_data;
-uniform vec2 scale = vec2(1.0);
+uniform vec2 scale = vec2(1.5);
 
 void process() {
 	ivec2 pos_image_size = textureSize(bees_data, 0);
