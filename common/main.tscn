@@ -1,16 +1,21 @@
-[gd_scene load_steps=2 format=3 uid="uid://d3c38wf1yrhsk"]
+[gd_scene load_steps=3 format=3 uid="uid://d3c38wf1yrhsk"]
 
 [ext_resource type="Script" uid="uid://d11n60ldnp4n2" path="res://bees/BeesState.cs" id="2_83rqg"]
+[ext_resource type="PackedScene" uid="uid://bdp0xx3v0fqs1" path="res://beekeeper/beekeeper.tscn" id="2_pb02x"]
 
 [node name="Main" type="Node2D"]
 
 [node name="BeesState" type="Node2D" parent="."]
 script = ExtResource("2_83rqg")
-FriendRadius = 50.0
-AvoidRadius = 30.0
-MinVelocity = 25.0
-MaxVelocity = 100.0
+FriendRadius = 60.0
+AvoidRadius = 40.0
+MinVelocity = 10.0
+MaxVelocity = 50.0
 AlignmentFactor = 5.0
 CohesionFactor = 5.0
 SeparationFactor = 5.0
 metadata/_custom_type_script = "uid://d11n60ldnp4n2"
+
+[node name="Beekeeper" parent="." instance=ExtResource("2_pb02x")]
+position = Vector2(40, 40)
+Acceleration = 300.0
